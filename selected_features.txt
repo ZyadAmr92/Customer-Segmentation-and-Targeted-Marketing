@@ -1,0 +1,8 @@
+Income
+Income_Spending_Ratio
+Transactions
+Age
+Satisfaction_Score
+Spending
+Spending_Per_Transaction
+Loyalty_Score
